@@ -1,0 +1,24 @@
+{
+    "name": "mern-estate",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "type": "module",
+    "scripts": {
+        "dev": "nodemon api/index.js",
+        "start": "node api/index.js"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/Hanhur/mern-estate.git"
+    },
+    "keywords": [],
+    "bugs": {
+        "url": "https://github.com/Hanhur/mern-estate/issues"
+    },
+    "homepage": "https://github.com/Hanhur/mern-estate#readme",
+    "dependencies": {
+        "express": "^5.3.0",
+        "nodemon": "^3.1.14"
+    }
+}
